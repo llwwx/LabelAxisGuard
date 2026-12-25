@@ -1,0 +1,63 @@
+{
+  "semantic_confusion": {
+    "cells": [
+      {
+        "truth": "bird",
+        "prediction": "bird",
+        "count": 1
+      },
+      {
+        "truth": "cat",
+        "prediction": "cat",
+        "count": 1
+      },
+      {
+        "truth": "dog",
+        "prediction": "dog",
+        "count": 1
+      }
+    ],
+    "recall": {
+      "cat": 1.0,
+      "dog": 1.0,
+      "bird": 1.0
+    },
+    "macro_recall_on_present_classes": 1.0
+  },
+  "index_assumed_confusion": {
+    "cells": [
+      {
+        "truth": "bird",
+        "prediction": "bird",
+        "count": 1
+      },
+      {
+        "truth": "cat",
+        "prediction": "cat",
+        "count": 1
+      },
+      {
+        "truth": "dog",
+        "prediction": "dog",
+        "count": 1
+      }
+    ],
+    "recall": {
+      "cat": 1.0,
+      "dog": 1.0,
+      "bird": 1.0
+    },
+    "macro_recall_on_present_classes": 1.0
+  },
+  "pass": true,
+  "permutation_for_expected_order": [
+    0,
+    1,
+    2
+  ],
+  "sample_count": 3,
+  "semantic_accuracy": 1.0,
+  "index_assumed_accuracy": 1.0,
+  "tie_count": 0,
+  "disagreements": []
+}

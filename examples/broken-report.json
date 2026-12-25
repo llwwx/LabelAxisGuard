@@ -1,0 +1,82 @@
+{
+  "semantic_confusion": {
+    "cells": [
+      {
+        "truth": "bird",
+        "prediction": "bird",
+        "count": 1
+      },
+      {
+        "truth": "cat",
+        "prediction": "cat",
+        "count": 1
+      },
+      {
+        "truth": "dog",
+        "prediction": "dog",
+        "count": 1
+      }
+    ],
+    "recall": {
+      "cat": 1.0,
+      "dog": 1.0,
+      "bird": 1.0
+    },
+    "macro_recall_on_present_classes": 1.0
+  },
+  "index_assumed_confusion": {
+    "cells": [
+      {
+        "truth": "bird",
+        "prediction": "cat",
+        "count": 1
+      },
+      {
+        "truth": "cat",
+        "prediction": "dog",
+        "count": 1
+      },
+      {
+        "truth": "dog",
+        "prediction": "bird",
+        "count": 1
+      }
+    ],
+    "recall": {
+      "cat": 0.0,
+      "dog": 0.0,
+      "bird": 0.0
+    },
+    "macro_recall_on_present_classes": 0.0
+  },
+  "pass": false,
+  "permutation_for_expected_order": [
+    1,
+    2,
+    0
+  ],
+  "sample_count": 3,
+  "semantic_accuracy": 1.0,
+  "index_assumed_accuracy": 0.0,
+  "tie_count": 0,
+  "disagreements": [
+    {
+      "id": "a",
+      "semantic": "cat",
+      "index_assumed": "dog",
+      "truth": "cat"
+    },
+    {
+      "id": "b",
+      "semantic": "dog",
+      "index_assumed": "bird",
+      "truth": "dog"
+    },
+    {
+      "id": "c",
+      "semantic": "bird",
+      "index_assumed": "cat",
+      "truth": "bird"
+    }
+  ]
+}

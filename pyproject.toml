@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "labelaxisguard"
+version = "0.2.1"
+description = "Expose classifier score-column label permutations before metric reporting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "0BSD"
+license-files = ["LICENSE"]
+dependencies = []
+[project.scripts]
+labelaxisguard = "labelaxisguard:main"
+[tool.setuptools]
+py-modules = ["labelaxisguard"]

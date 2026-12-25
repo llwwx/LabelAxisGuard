@@ -1,0 +1,41 @@
+{
+  "expected_order": [
+    "cat",
+    "dog",
+    "bird"
+  ],
+  "model_order": [
+    "cat",
+    "dog",
+    "bird"
+  ],
+  "samples": [
+    {
+      "id": "a",
+      "truth": "cat",
+      "scores": [
+        9,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "b",
+      "truth": "dog",
+      "scores": [
+        0,
+        8,
+        1
+      ]
+    },
+    {
+      "id": "c",
+      "truth": "bird",
+      "scores": [
+        1,
+        2,
+        7
+      ]
+    }
+  ]
+}
