@@ -1,5 +1,7 @@
-import unittest, json
+import json
+import unittest
 from pathlib import Path
+
 from labelaxisguard import audit
 
 
@@ -7,9 +9,7 @@ class V02(unittest.TestCase):
     def test_confusion(self):
         r = audit(json.loads(Path("examples/broken.json").read_text(encoding="utf-8")))
         self.assertEqual(r["semantic_confusion"]["macro_recall_on_present_classes"], 1)
-        self.assertEqual(
-            r["index_assumed_confusion"]["macro_recall_on_present_classes"], 0
-        )
+        self.assertEqual(r["index_assumed_confusion"]["macro_recall_on_present_classes"], 0)
 
     def test_sparse_counts(self):
         r = audit(json.loads(Path("examples/safe.json").read_text(encoding="utf-8")))

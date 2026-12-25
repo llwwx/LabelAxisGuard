@@ -1,5 +1,7 @@
-import unittest, json
+import json
+import unittest
 from pathlib import Path
+
 from labelaxisguard import audit
 
 
@@ -17,9 +19,7 @@ class Test(unittest.TestCase):
         self.assertEqual(r["index_assumed_accuracy"], 0)
 
     def test_permutation(self):
-        self.assertEqual(
-            audit(f("broken"))["permutation_for_expected_order"], [1, 2, 0]
-        )
+        self.assertEqual(audit(f("broken"))["permutation_for_expected_order"], [1, 2, 0])
 
     def test_ties(self):
         b = f()
